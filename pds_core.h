@@ -2,7 +2,7 @@
 //
 // Cadeia: amostra -> passa-alta IIR (SOS, 3 kHz) -> potência média em blocos de 160
 //         amostras (10 ms) -> detector causal de picos -> taxa de eventos (5 s)
-//         -> máquina de estados (0 aguarda, 1 confirma, 2 monitora, 3 finalizado).
+
 
 #pragma once
 #include <stdint.h>
@@ -10,7 +10,7 @@
 
 namespace pds {
 
-// ---- Parâmetros (seção 7 do relatório) ----
+
 constexpr int   kFs            = 16000;
 constexpr int   kBlock         = 160;      // 10 ms
 constexpr float kBlockMs       = 10.0f;

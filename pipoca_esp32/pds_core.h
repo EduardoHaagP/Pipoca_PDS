@@ -10,7 +10,7 @@
 
 namespace pds {
 
-// ---- Parâmetros (seção 7 do relatório) ----
+// ---- Parâmetros ----
 constexpr int   kFs            = 16000;
 constexpr int   kBlock         = 160;      // 10 ms
 constexpr float kBlockMs       = 10.0f;
